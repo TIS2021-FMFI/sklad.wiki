@@ -1,5 +1,9 @@
-Welcome to the SKLAD wiki!
-Návrh
+*Welcome to the SKLAD wiki!*
+*Návrh*
 https://docs.google.com/document/d/1vUONwFqmN9m-3fkhzORHHNRWKXKwGflxa3UOolPX0VY/edit
-Katalóg
+
+*Katalóg*
 https://docs.google.com/document/d/1zVRzsdOkRD50f_J7WqVphwE0JahvzaXhyH0TgaOy8uc/edit
+
+*Class diagram (treba mat štiahnuté draw IO)*
+https://drive.google.com/file/d/1LOJ3L6eMZoLlwEtzR4IJQIm_oqU-cAiv/view
