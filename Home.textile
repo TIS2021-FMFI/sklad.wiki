@@ -4,3 +4,5 @@
 *"Katalóg":https://docs.google.com/document/d/1zVRzsdOkRD50f_J7WqVphwE0JahvzaXhyH0TgaOy8uc/edit*
 
 *"Class diagram (treba mat stiahnuté draw IO)":https://drive.google.com/file/d/1LOJ3L6eMZoLlwEtzR4IJQIm_oqU-cAiv/view*
+
+*"State diagram":https://drive.google.com/file/d/1pBwFhCnE4nOWU6ZCC-21dvYc0YYn0hnU/view?usp=sharing*
