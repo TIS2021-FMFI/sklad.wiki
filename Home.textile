@@ -7,4 +7,4 @@
 
 *"State diagram":https://drive.google.com/file/d/1pBwFhCnE4nOWU6ZCC-21dvYc0YYn0hnU/view?usp=sharing*
 
-*"Component diagram": https://drive.google.com/file/d/1mD3cLhLDberv10B03mMMHdi0_69JRijk/view?usp=sharing*
+*"Component diagram":https://drive.google.com/file/d/1mD3cLhLDberv10B03mMMHdi0_69JRijk/view?usp=sharing*
