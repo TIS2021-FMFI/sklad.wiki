@@ -3,4 +3,4 @@
 
 *"Katalóg":https://docs.google.com/document/d/1zVRzsdOkRD50f_J7WqVphwE0JahvzaXhyH0TgaOy8uc/edit*
 
-*"Class diagram ": https://drive.google.com/file/d/1LOJ3L6eMZoLlwEtzR4IJQIm_oqU-cAiv/view*
+*"Class diagram (treba mat stiahnuté draw IO)":https://drive.google.com/file/d/1LOJ3L6eMZoLlwEtzR4IJQIm_oqU-cAiv/view*
